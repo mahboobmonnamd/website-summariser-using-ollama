@@ -1,0 +1,10 @@
+openai
+httpx
+beautifulsoup4
+python-dotenv
+pytest
+pytest-asyncio
+IPython
+ollama
+scraper
+requests
